@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sender | Local Screen Stream</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body data-page="sender">
+    <main class="shell">
+      <section class="hero">
+        <div class="eyebrow">Broadcaster</div>
+        <h1>Laptop jadi sumber siaran.</h1>
+        <p>
+          Halaman ini wajib dibuka dari laptop lewat
+          <strong>localhost</strong>. TV cukup buka URL viewer dari IP laptop.
+        </p>
+      </section>
+
+      <section class="card">
+        <div class="actions">
+          <button class="button secondary" id="create-session-button">Bikin Sesi Baru</button>
+          <button class="button" id="share-button">Start Screen Share</button>
+          <button class="button secondary" id="stop-button">Stop Share</button>
+          <button class="button secondary" id="copy-direct-url-button">Copy URL Viewer</button>
+        </div>
+
+        <div class="status" id="sender-status" data-tone="neutral">
+          Menyiapkan sesi...
+        </div>
+
+        <div class="info-grid">
+          <div class="field">
+            <label>Kode sesi</label>
+            <div class="display-box session-code" id="session-code">------</div>
+          </div>
+          <div class="field">
+            <label>URL sender laptop</label>
+            <div class="display-box" id="sender-url">Memuat...</div>
+          </div>
+          <div class="field">
+            <label>URL viewer yang dibuka di TV</label>
+            <div class="display-box" id="viewer-base-urls">Memuat...</div>
+          </div>
+          <div class="field">
+            <label>URL display langsung untuk TV</label>
+            <div class="display-box" id="viewer-direct-urls">Memuat...</div>
+          </div>
+        </div>
+
+        <div class="notes">
+          <div><strong>Flow cepat:</strong> buka URL display langsung di TV, lalu klik Start Screen Share di laptop.</div>
+          <div><strong>Catatan:</strong> browser sender akan minta izin pilih layar, window, atau tab.</div>
+        </div>
+
+        <div class="preview-frame" id="sender-stage" data-active="false">
+          <video id="sender-preview" autoplay muted playsinline></video>
+          <div class="placeholder" id="sender-placeholder">
+            Preview akan muncul di sini setelah layar dipilih dari browser laptop.
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

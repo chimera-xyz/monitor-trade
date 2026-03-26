@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local Screen Stream</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body data-page="home">
+    <main class="shell">
+      <section class="hero">
+        <div class="eyebrow">LAN Screen Stream</div>
+        <h1>Stream layar laptop ke TV lewat browser lokal.</h1>
+        <p>
+          Ini versi lokal buat ganti Miracast yang sering putus. Laptop jadi broadcaster,
+          TV jadi viewer. Keduanya harus ada di jaringan yang sama.
+        </p>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <h2>Laptop</h2>
+          <p>
+            Buka halaman sender di laptop, bikin sesi, lalu pilih layar atau window yang
+            mau dibagikan.
+          </p>
+          <div class="field" style="margin-top: 18px">
+            <label>URL sender</label>
+            <div class="display-box" id="home-localhost-url">Memuat...</div>
+          </div>
+          <div class="actions">
+            <a class="button" href="/sender">Buka Sender</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>TV / Smart Display</h2>
+          <p>
+            Buka URL viewer dari browser TV. Setelah itu masukkan kode sesi yang muncul di
+            laptop.
+          </p>
+          <div class="field" style="margin-top: 18px">
+            <label>URL viewer dari TV</label>
+            <div class="display-box" id="home-viewer-urls">Memuat...</div>
+          </div>
+          <div class="actions">
+            <a class="button secondary" href="/viewer">Buka Viewer</a>
+          </div>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

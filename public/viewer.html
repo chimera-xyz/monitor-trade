@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Viewer | Local Screen Stream</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body data-page="viewer">
+    <main class="viewer-shell">
+      <header class="viewer-topbar">
+        <div>
+          <div class="eyebrow">TV Viewer</div>
+          <h1>Tampilan layar live dari laptop.</h1>
+        </div>
+
+        <div class="viewer-controls">
+          <form class="viewer-form" onsubmit="return false;">
+            <input
+              id="viewer-code-input"
+              type="text"
+              inputmode="latin"
+              maxlength="6"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="Kode sesi"
+            />
+            <button class="button" id="connect-button" type="button">Connect</button>
+          </form>
+          <button class="button secondary" id="fullscreen-button" type="button">
+            Fullscreen
+          </button>
+        </div>
+      </header>
+
+      <div class="status" id="viewer-status" data-tone="neutral">
+        Masukkan kode sesi dari laptop.
+      </div>
+
+      <section class="viewer-frame card" id="viewer-stage" data-active="false">
+        <video id="remote-video" autoplay muted playsinline></video>
+        <div class="placeholder" id="viewer-placeholder">
+          Buka halaman sender di laptop, lihat kode sesi, lalu masukkan kode itu di sini.
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
